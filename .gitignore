@@ -1,0 +1,7 @@
+﻿node_modules/
+dist/
+.env
+*.log
+vite.err.log
+vite.out.log
+.tmp-edge-profile/

@@ -1,0 +1,6 @@
+name = "subtitle-review-studio"
+compatibility_date = "2026-05-09"
+pages_build_output_dir = "dist"
+
+[vars]
+YOUTUBE_API_BASE = "https://www.googleapis.com/youtube/v3"
